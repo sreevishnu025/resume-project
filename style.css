@@ -26,3 +26,43 @@
   .profile-portrait figcaption{left:-12px;width:200px}
   .cert-image{height:190px}
 }
+
+html,body{overflow-x:clip}
+.hero-actions{flex-wrap:wrap}
+.hero-metrics{flex-wrap:wrap}
+.cert-image-link{width:100%}
+.profile-portrait img{transform:translateZ(0)}
+
+@media(max-width:1100px){
+  .hero{grid-template-columns:minmax(0,1fr) 320px;gap:30px}
+  .profile-portrait{width:320px}
+  .hero h1{font-size:clamp(3.2rem,7vw,6.2rem)}
+}
+
+@media(max-width:850px){
+  .hero{grid-template-columns:minmax(0,1fr) 280px;gap:20px}
+  .profile-portrait{width:280px}
+  .hero h1{font-size:clamp(3.1rem,8vw,5.2rem)}
+}
+
+@media(max-width:640px){
+  .hero h1{font-size:clamp(2.7rem,12vw,4.2rem)}
+  .hero-metrics{gap:18px}
+  .hero-actions{gap:10px}
+  .hero-actions .button{justify-content:center}
+  .section-title{gap:12px}
+  .section-index{white-space:nowrap}
+  .cert-image{height:auto;aspect-ratio:4/3}
+  footer{align-items:center}
+}
+
+@media(max-width:360px){
+  .hero{padding-left:18px;padding-right:18px}
+  .hero-metrics{gap:12px}
+  .hero-metrics small{max-width:78px}
+  .profile-portrait{width:min(220px,72vw)}
+  .profile-portrait figcaption{width:184px;left:-8px}
+  .section{padding-left:18px;padding-right:18px}
+  .contact-details{flex-direction:column}
+  footer{flex-direction:column;text-align:center}
+}
