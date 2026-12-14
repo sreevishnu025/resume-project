@@ -66,3 +66,62 @@ html,body{overflow-x:clip}
   .contact-details{flex-direction:column}
   footer{flex-direction:column;text-align:center}
 }
+
+.folder-link{
+  color:var(--blue-dark);
+  font-weight:800;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.folder-link:hover{text-decoration:underline}
+.document-preview{
+  position:relative;
+  display:grid;
+  place-items:center;
+  height:205px;
+  background:
+    linear-gradient(135deg,#edf2fa 0 50%,#e3e9f4 50% 100%);
+  text-decoration:none;
+  overflow:hidden;
+}
+.document-preview:before{
+  content:"";
+  position:absolute;
+  width:128px;
+  height:150px;
+  background:#fff;
+  border:1px solid #d6deec;
+  border-radius:8px;
+  box-shadow:0 14px 28px #17244012;
+  transform:rotate(-2deg);
+}
+.document-icon{
+  position:relative;
+  z-index:1;
+  display:grid;
+  place-items:center;
+  width:64px;
+  height:64px;
+  border-radius:50%;
+  background:var(--navy);
+  color:#fff;
+  font:800 .72rem Manrope,sans-serif;
+  letter-spacing:.08em;
+  box-shadow:0 10px 22px #101a2d24;
+}
+.document-open{
+  position:absolute;
+  right:18px;
+  bottom:14px;
+  color:#73809a;
+  font-size:.9rem;
+}
+.document-card:hover .document-preview:before{
+  transform:rotate(0) translateY(-3px);
+}
+.document-preview:before{transition:transform .3s var(--ease)}
+
+@media(max-width:640px){
+  .document-preview{height:190px}
+  .folder-link{display:inline-block;white-space:normal}
+}
