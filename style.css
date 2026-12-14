@@ -7,12 +7,12 @@
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:56px}
 .hero-content{max-width:700px}
 .profile-portrait{position:relative;z-index:3;justify-self:end;width:min(390px,32vw);margin:0;padding:12px;background:#ffffff0d;border:1px solid #ffffff18;border-radius:220px 220px 24px 24px;box-shadow:0 28px 70px #070d1d55}
-.profile-portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:210px 210px 16px 16px;filter:saturate(.88) contrast(1.03)}
+.profile-portrait img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 32%;border-radius:210px 210px 16px 16px;filter:saturate(.88) contrast(1.03)}
 .profile-portrait figcaption{position:absolute;left:-28px;bottom:-18px;width:220px;padding:15px 18px;display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);border-radius:10px;box-shadow:0 18px 40px #080d1d33}
 .profile-portrait figcaption span{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--blue);font:800 .8rem Manrope}
 .profile-portrait figcaption small{font-weight:700;line-height:1.35}
 .cert-image-link{display:block;background:#edf2fa;overflow:hidden}
-.cert-image{display:block;width:100%;height:205px;object-fit:cover;object-position:center;transition:transform .35s var(--ease)}
+.cert-image{display:block;width:100%;height:205px;object-fit:contain;object-position:center;background:#edf2fa;transition:transform .35s var(--ease)}
 .cert-card:hover .cert-image{transform:scale(1.025)}
 
 @media(max-width:850px){
